@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PasteViaKeySimulationCPP/PasteViaKeySimulationCPP.vcxproj" Id="80c23af0-427b-4e30-a25c-4009491146be" />
+</Solution>
